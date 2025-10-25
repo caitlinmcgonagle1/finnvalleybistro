@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Finn Valley Bar & Bistro — Menu</title>
+  <meta name="description" content="View and download the Finn Valley Bar & Bistro menu.">
+  <meta property="og:title" content="Finn Valley Bar & Bistro — Menu">
+  <meta property="og:description" content="Tap to view or download the menu.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#111111">
+  <style>
+    :root { --bg:#0b0b0b; --fg:#ffffff; --muted:#bdbdbd; --accent:#ffcf33; }
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif;}
+    .wrap{max-width:800px;margin:0 auto;padding:20px;}
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px;}
+    h1{font-size:clamp(1.4rem, 3.5vw, 2rem);margin:0;}
+    .tag{font-size:0.95rem;color:var(--muted);}
+    .cta{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 22px;}
+    .btn{appearance:none;border:none;border-radius:999px;padding:12px 18px;font-weight:600;cursor:pointer;text-decoration:none;color:#111;background:var(--accent);}
+    .btn.secondary{background:#222;color:#fff;border:1px solid #333}
+    .frame{width:100%;aspect-ratio:3/4;background:#111;border:1px solid #222;border-radius:16px;overflow:hidden;}
+    .note{color:var(--muted);font-size:0.9rem;margin-top:10px}
+    iframe{width:100%;height:100%;border:0}
+    footer{margin:26px 0 6px;color:var(--muted);font-size:0.85rem;text-align:center;}
+    .logo{font-weight:800;letter-spacing:0.4px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <div class="logo">Finn Valley Bar & Bistro</div>
+        <h1>Menu</h1>
+        <div class="tag">Tap a button below to view or download</div>
+      </div>
+    </header>
+
+    <div class="cta">
+      <a class="btn" href="./finnvalleybistromenu.pdf" target="_blank" rel="noopener">Open Menu</a>
+      <a class="btn secondary" href="./finnvalleybistromenu.pdf" download>Download PDF</a>
+    </div>
+
+    <div class="frame">
+      <iframe src="./finnvalleybistromenu.pdf#view=FitH" title="Finn Valley Bar & Bistro Menu"></iframe>
+    </div>
+    <p class="note">Having trouble? Tap “Open Menu” to view full-screen.</p>
+
+    <footer>© Finn Valley Bar & Bistro</footer>
+  </div>
+</body>
+</html>
